@@ -142,7 +142,7 @@
   <div class="hero-left">
     <p class="hero-subtitle">Agile Product Manager &amp; UX Researcher</p>
     <h1>Research that <em>moves</em> people, products, and policy.</h1>
-    <p class="hero-bio" style="margin-top:24px;">I am Tobi Oloyede, a product builder and DrPH candidate who turns deep user research into products people can use. I define the problem, prioritize what matters, and take ideas from evidence to live prototype, with a focus on health equity and communities that products too often overlook.</p>
+    <p class="hero-bio" style="margin-top:24px;">I am Dr. Tobi Oloyede, a product builder with a doctorate in public health who turns deep user research into products people can use. I define the problem, prioritize what matters, and take ideas from evidence to live prototype, with a focus on health equity and communities that products too often overlook.</p>
     <div class="hero-tags">
       <span class="tag">Agile / Scrum</span>
       <span class="tag">Product Strategy</span>
@@ -227,12 +227,75 @@
       </div>
     </div>
 
-    <!-- CASE 2: Mama Compass -->
+    <!-- CASE 2: SmartRecap -->
     <div class="case-card" onclick="toggleCase(this)">
       <div class="case-header">
         <div>
           <div class="case-meta">
             <span class="case-num">02</span>
+            <span class="case-org">SkillMe AI Product Management Internship</span>
+            <span class="case-duration">Dec 2026</span>
+            <span class="case-badge">Full case study</span>
+          </div>
+          <h3 class="case-title">SmartRecap: Taking an AI Meeting-Notes Feature from User Research to Launch Plan</h3>
+          <p class="case-summary">A four-week AI product case study: user interviews, a PRD with a prompt and eval spec, a clickable prototype tested with a real user, and a launch plan with metrics and rollout guardrails. The AI drafts; people confirm.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px">
+            <a class="case-link" href="https://docs.google.com/document/d/1H3yiIdNOUVSFx5pcI4BrNv73zq_OqxFh/edit?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="margin-top: 0">Read the case study</a>
+            <a class="case-link" href="https://docs.google.com/presentation/d/1dOBhQ8-7aJMoLv9UmK_i53B6wWBdYA5E/edit?usp=drive_link" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="margin-top: 0">Click through the prototype</a>
+            <a class="case-link" href="https://drive.google.com/file/d/1b051S1GOf9AJY5YyEmWaqaX5yAiVs1o-/view?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="margin-top: 0">Watch the 60-second walkthrough</a>
+          </div>
+        </div>
+        <div class="case-toggle">+</div>
+      </div>
+      <div class="case-body">
+        <div class="case-body-grid">
+          <div>
+            <div class="body-section">
+              <p class="body-label">The Challenge</p>
+              <div class="body-text">
+                <p>AI note-takers can already transcribe and summarize meetings. I wanted to know whether the real problem was something else: what happens to the work after the meeting ends.</p>
+                <p>Interviews with five regular meeting attendees showed it was. All five described uncertainty about who owned a follow-up, and three described a task that was dropped because of it. As one put it, “Everyone remembered discussing it, but nobody was certain who had taken responsibility.”</p>
+              </div>
+            </div>
+            <div class="body-section">
+              <p class="body-label">Process</p>
+              <ul class="phase-list">
+                <li class="phase-item"><span class="phase-num">01</span><div class="phase-text"><strong>Discovery</strong>Ran five interviews about past behavior, synthesized five themes, and analyzed Otter.ai, Fireflies.ai, Zoom AI Companion, and a manual baseline using real G2, Capterra, and community reviews.</div></li>
+                <li class="phase-item"><span class="phase-num">02</span><div class="phase-text"><strong>PRD and AI Spec</strong>Wrote goals and non-goals, six user stories with acceptance criteria two readers would judge the same way, a prompt spec with a confidence field, and an 11-case eval spec targeting hallucinated tasks and wrong owners.</div></li>
+                <li class="phase-item"><span class="phase-num">03</span><div class="phase-text"><strong>Clickable Spec and Stakeholder Memo</strong>Built a six-screen grayscale prototype, wrote a memo naming the biggest technical risk, answered three engineering and design objections, and cut v1 scope with a reason for every deferral.</div></li>
+                <li class="phase-item"><span class="phase-num">04</span><div class="phase-text"><strong>User Walkthrough</strong>Tested the prototype, without on-screen hints, with a nonprofit leader who had never seen it. They caught the wrong owner on their own, and their questions led to three design changes.</div></li>
+                <li class="phase-item"><span class="phase-num">05</span><div class="phase-text"><strong>Launch Plan and Metrics</strong>Designed a phased rollout with checkable pause conditions, an 8-metric dashboard spec tied to named events, and a kill-or-iterate rule with explicit thresholds.</div></li>
+              </ul>
+            </div>
+            <div class="body-section">
+              <p class="body-label">Key Insights</p>
+              <ul class="insight-list">
+                <li class="insight-item">The opportunity was not a better summary but a reliable path from discussion to a confirmed owner and deadline.</li>
+                <li class="insight-item">The biggest risk came from upstream data, not the model: a wrong speaker label in the transcript produces a real quote assigned to the wrong person, which a hallucination check cannot catch.</li>
+                <li class="insight-item">With no ground truth for real meetings, how often people correct the AI is the most useful quality signal, so the owner correction rate drives the rollout guardrails.</li>
+              </ul>
+            </div>
+          </div>
+          <div>
+            <div class="impact-callout">
+              <h4>Outcome</h4>
+              <p>A complete, publicly shared case study from research to launch plan, with a clickable prototype, an evaluation plan for the AI, and an honest reflection on what I would do differently.</p>
+            </div>
+            <div class="sidebar-card"><h4>Role</h4><div class="sidebar-pills"><span class="pill">AI Product Manager</span><span class="pill">UX Researcher</span></div></div>
+            <div class="sidebar-card"><h4>Tools</h4><div class="sidebar-pills"><span class="pill">Claude</span><span class="pill">Google Docs</span><span class="pill">Google Slides</span><span class="pill">G2 and Capterra</span></div></div>
+            <div class="sidebar-card"><h4>Methods Used</h4><div class="sidebar-pills"><span class="pill">User Interviews</span><span class="pill">Competitive Analysis</span><span class="pill">PRD</span><span class="pill">Prompt and Eval Spec</span><span class="pill">Usability Testing</span><span class="pill">Metrics Design</span></div></div>
+            <div class="sidebar-card"><h4>Context</h4><div class="sidebar-pills"><span class="pill">5 Interviews</span><span class="pill">4 Weeks</span><span class="pill">AI Product Management</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CASE 2: Mama Compass -->
+    <div class="case-card" onclick="toggleCase(this)">
+      <div class="case-header">
+        <div>
+          <div class="case-meta">
+            <span class="case-num">03</span>
             <span class="case-org">Mama Compass (Independent)</span>
             <span class="case-duration">Jan 2026 to Present</span>
           </div>
@@ -286,7 +349,7 @@
       <div class="case-header">
         <div>
           <div class="case-meta">
-            <span class="case-num">03</span>
+            <span class="case-num">04</span>
             <span class="case-org">Tech Fleet: Global Ecovillage Network</span>
             <span class="case-duration">2026 to Present</span>
           </div>
@@ -342,7 +405,7 @@
       <div class="case-header">
         <div>
           <div class="case-meta">
-            <span class="case-num">04</span>
+            <span class="case-num">05</span>
             <span class="case-org">Geeks for Social Change</span>
             <span class="case-duration">Feb 2026 to Present</span>
           </div>
@@ -396,7 +459,7 @@
       <div class="case-header">
         <div>
           <div class="case-meta">
-            <span class="case-num">05</span>
+            <span class="case-num">06</span>
             <span class="case-org">Bristol Myers Squibb, R&amp;D</span>
             <span class="case-duration">Summer 2024 &amp; Summer 2025</span>
           </div>
@@ -446,7 +509,7 @@
       <div class="case-header">
         <div>
           <div class="case-meta">
-            <span class="case-num">06</span>
+            <span class="case-num">07</span>
             <span class="case-org">Independent Research Project</span>
             <span class="case-duration">4 Months</span>
           </div>
@@ -505,7 +568,7 @@
       <div class="case-header">
         <div>
           <div class="case-meta">
-            <span class="case-num">07</span>
+            <span class="case-num">08</span>
             <span class="case-org">Financial Start-up, Lagos (Freelance)</span>
             <span class="case-duration">Freelance</span>
           </div>
@@ -584,7 +647,7 @@
   <h2 class="section-title">Background</h2>
   <div class="about-grid">
     <div class="about-text">
-      <p>I am an Agile product builder and UX researcher, and a doctoral candidate in Public Health at Georgia Southern University. My work sits at the intersection of UX research, product strategy, and health equity. I have spent more than seven years conducting qualitative and mixed-methods research in academic, clinical, and community settings, and I bring that research practice into every product decision.</p>
+      <p>I am an Agile product builder and UX researcher, with a DrPH in Public Health from Georgia Southern University. My work sits at the intersection of UX research, product strategy, and health equity. I have spent more than seven years conducting qualitative and mixed-methods research in academic, clinical, and community settings, and I bring that research practice into every product decision.</p>
       <p>That background gives me something specific: I know how to understand users whose experiences are shaped by systems they did not design and cannot easily opt out of, and how to turn that understanding into product decisions. Whether that is patients navigating clinical trial processes, mothers deciding who to trust for support, or community organizations working with underfunded digital tools, I surface what is actually happening and build toward what would help.</p>
       <p>I have worked with Bristol Myers Squibb, Geeks for Social Change, Denali Therapeutics, and community organizations across Georgia and Nigeria. I use AI tools daily to move faster from insight to working prototype, with human judgment owning accuracy and ethics.</p>
     </div>
@@ -624,7 +687,7 @@
       <div class="skills-group">
         <h4>Education</h4>
         <ul>
-          <li>DrPH, Community Health Behavior and Education, Georgia Southern University (expected Dec 2026)</li>
+          <li>DrPH, Community Health Behavior and Education, Georgia Southern University, 2026</li>
           <li>MA, Social Sciences (Sociology), Georgia Southern University</li>
           <li>MA, Liberal Studies, East Tennessee State University</li>
           <li>BA, English and Literary Studies, Ekiti State University, Nigeria</li>
@@ -668,7 +731,7 @@
 
 <hr class="divider">
 <footer>
-  <div class="footer-name">Tobi Oloyede, DrPH(c), CHES</div>
+  <div class="footer-name">Tobi Oloyede, DrPH, CHES</div>
   <div class="footer-contact">
     <a href="mailto:oloyedetobi99@gmail.com">oloyedetobi99@gmail.com</a><br>
     +1 (678) 372-5126<br>
